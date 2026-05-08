@@ -8,11 +8,6 @@
 ####  Focused on Cosmos, IBC, and the inter‑chain token economy
 [https://state-of-protocol.dev](https://state-of-protocol.dev) 
 
-[![trophy](https://github-profile-trophy.vercel.app/?username=state-of-protocol)](https://github.com/ryo-ma/github-profile-trophy) 
-
-<!-- Banner profil (masukkan URL imej anda di sini) -->
-<!-- ![Banner](https://via.placeholder.com/800x200?text=Inter‑Chain+Strategist) -->
-
 - 🔭 I’m passionate about **Cosmos Hub, IBC, Tokenomics, Governance, and multi‑chain coordination**
 - 🌱 I’m currently managing **community idea generation & strategic partnerships at State of Protocol**
 - 👯 I’m looking to collaborate on **Cosmos‑based projects, inter‑chain DAOs, and protocol management**
