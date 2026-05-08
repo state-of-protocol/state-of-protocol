@@ -75,5 +75,3 @@ Reach me on [Twitter](https://twitter.com/state-of-protocol) or [Telegram](https
 
 [![GitHub Streak](https://streak-stats.demolab.com/?user=state-of-protocol&theme=radical)](https://git.io/streak-stats)
 [![trophy](https://github-profile-trophy.vercel.app/?username=state-of-protocol&theme=radical&row=1)](https://github.com/ryo-ma/github-profile-trophy)
-
-[![Visitor Count](https://visitcount.itsvg.in/api?id=state-of-protocol&label=Profile%20Views&color=1&icon=5&pretty=true)](https://visitcount.itsvg.in)
