@@ -66,12 +66,13 @@ I’m always open to discussing:
 Reach me on [Twitter](https://twitter.com/state-of-protocol) or [Telegram](https://t.me/stateofprotocol) – let’s turn chains into a true network.
 
 ---
-
 ### 📊 Profile Vitals
-[![state-of-protocol's GitHub stats](https://github-readme-stats.vercel.app/api?username=state-of-protocol&show_icons=true&theme=radical)](https://github.com/anuraghazra/github-readme-stats)
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=state-of-protocol&layout=compact&theme=radical)](https://github.com/anuraghazra/github-readme-stats)  
 
-*Note: Top languages don’t define me – I speak strategy, not syntax.*  
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=state-of-protocol&show_icons=true&theme=graywhite&hide_title=true&hide=issues&count_private=true" alt="GitHub Stats" />
+  <img src="https://github-profile-trophy.vercel.app/?username=state-of-protocol&theme=flat&no-frame=true&row=1&column=4" alt="Trophies" />
+</p>
 
-[![GitHub Streak](https://streak-stats.demolab.com/?user=state-of-protocol&theme=radical)](https://git.io/streak-stats)
-[![trophy](https://github-profile-trophy.vercel.app/?username=state-of-protocol&theme=radical&row=1)](https://github.com/ryo-ma/github-profile-trophy)
+<p align="center">
+  <em>Strategy over syntax. Impact over commits.</em>
+</p>
